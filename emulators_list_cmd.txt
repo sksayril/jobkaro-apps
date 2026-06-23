@@ -1,0 +1,14 @@
+3 available emulators:
+
+Id                                                                                                                                              • Name                                                                                                                                            • Manufacturer • Platform
+
+INFO    | Storing crashdata in: C:\Users\Admin\AppData\Local\Temp\\AndroidEmulator\emu-crash-34.2.15.db, detection is enabled for process: 2196 • INFO    | Storing crashdata in: C:\Users\Admin\AppData\Local\Temp\\AndroidEmulator\emu-crash-34.2.15.db, detection is enabled for process: 2196 •              • android
+Pixel_9_Pro_API_35                                                                                                                              • Pixel 9 Pro API 35                                                                                                                              • Google       • android
+Pixel_9_Pro_XL_API_35                                                                                                                           • Pixel 9 Pro XL API 35                                                                                                                           • Google       • android
+
+To run an emulator, run 'flutter emulators --launch <emulator id>'.
+To create a new emulator, run 'flutter emulators --create [--name xyz]'.
+
+You can find more information on managing emulators at the links below:
+  https://developer.android.com/studio/run/managing-avds
+  https://developer.android.com/studio/command-line/avdmanager
